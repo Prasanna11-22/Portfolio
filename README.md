@@ -1,16 +1,52 @@
-# React + Vite
+# Prasanna's Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is my personal portfolio website. I built it to keep my projects, skills, certifications, and resume in one place so people can quickly see what I work on and reach out.
 
-Currently, two official plugins are available:
+## What's inside
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Hero & Intro** – quick introduction, animated roles, status, and a link to my resume (`public/Resume.pdf`).
+- **About** – a bit about how I got into coding and what I enjoy building.
+- **Projects** – selected work I've built along the way.
+- **Technical Skills** – languages, frameworks, and tools I use regularly.
+- **Certifications, Leadership & Achievements** – courses, roles, and milestones.
+- **Contact** – direct links to my email, LinkedIn, GitHub, and LeetCode.
 
-## React Compiler
+## Built with
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- [React](https://react.dev/) and [Vite](https://vite.dev/)
+- [Tailwind CSS](https://tailwindcss.com/) for styling
+- [Framer Motion](https://www.framer.com/motion/) for animations
+- [Lucide React](https://lucide.dev/) for icons
+- [React Scroll](https://github.com/fisshy/react-scroll) for smooth section navigation
 
-## Expanding the ESLint configuration
+## Running it locally
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+If you want to run or tweak it on your own machine:
+
+```bash
+git clone https://github.com/Prasanna11-22/Portfolio.git
+cd Portfolio
+npm install
+npm run dev
+```
+
+Vite will print a local URL in the terminal (usually `http://localhost:5173`).
+
+Other useful scripts:
+
+```bash
+npm run build    # build for production into dist/
+npm run preview  # preview the production build locally
+npm run lint     # run ESLint checks
+```
+
+## Making it your own
+
+Most of the content lives inside individual components in `src/components/`. To swap in your own details, update those files and replace `public/mineportfolio.jpeg` and `public/Resume.pdf` with your own photo and resume.
+
+## Say hi
+
+- **GitHub:** [github.com/Prasanna11-22](https://github.com/Prasanna11-22)
+- **LinkedIn:** [linkedin.com/in/prasanna-s-32296432b](https://www.linkedin.com/in/prasanna-s-32296432b/)
+- **LeetCode:** [leetcode.com/u/Prasanna444333](https://leetcode.com/u/Prasanna444333/)
+- **Email:** prasannask20@gmail.com
